@@ -4,7 +4,25 @@
 <head>
 <meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
 <meta content="LeanHardware: proof-driven hardware development with intent clarification and unbounded refinement." name="description"/>
-<meta content="#101d36" name="theme-color"/><title>LeanHardware | Proof-Driven Hardware Development</title>
+<meta content="#101d36" name="theme-color"/><title>LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4</title>
+<meta name="citation_title" content="LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4">
+<meta name="citation_author" content="Wenji Fang">
+<meta name="citation_author" content="Ziyi Yang">
+<meta name="citation_author" content="Peichen Xie">
+<meta name="citation_author" content="Xian Zhang">
+<meta name="citation_author" content="Ruize Tang">
+<meta name="citation_author" content="Tianyu Chen">
+<meta name="citation_author" content="Fan Yang">
+<meta name="citation_author" content="Jing Wang">
+<meta name="citation_author" content="Yao Lu">
+<meta name="citation_author" content="Mengming Li">
+<meta name="citation_author" content="Wenkai Li">
+<meta name="citation_author" content="Zhiyuan Yan">
+<meta name="citation_author" content="Hongce Zhang">
+<meta name="citation_author" content="Zhiyao Xie">
+<meta name="citation_publication_date" content="2026/12/03">
+<meta name="citation_arxiv_id" content="2612.05355">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.05355">
 <style>
 :root{--navy:#101d36;--ink:#1c2b43;--muted:#5e6b80;--blue:#386ce8;--sky:#edf4ff;--teal:#069c92;--gold:#e9a83f;--paper:#f6f8fc;--line:#dfe6f1;--white:#fff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:#245bc8;text-decoration:none}a:hover{text-decoration:underline}button{font:inherit}header{position:sticky;z-index:40;top:0;background:#ffffffed;backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}.nav{max-width:1160px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:800;font-size:22px;letter-spacing:-1px;color:var(--navy)}.logo span{color:var(--blue)}nav{display:flex;gap:26px;font-size:14px;font-weight:650}nav a{color:#425069}.wrap{max-width:1120px;margin:auto;padding:0 25px}.hero{background:linear-gradient(125deg,#0d1930,#193a6b);color:white;padding:86px 0 82px;position:relative;overflow:hidden}.hero:after{content:'';position:absolute;width:540px;height:540px;border:1px solid #ffffff15;border-radius:50%;right:-120px;top:-170px;box-shadow:0 0 0 80px #ffffff06,0 0 0 160px #ffffff04;pointer-events:none}.eyebrow{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:2.1px;color:#9ecbff}.hero h1{font-size:clamp(44px,6vw,72px);letter-spacing:-3px;line-height:1.08;margin:15px 0 18px;max-width:900px}.hero p{font-size:20px;color:#cbdcf6;max-width:760px;line-height:1.6}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:29px}.btn{display:inline-block;padding:11px 20px;border-radius:10px;font-weight:700;font-size:14px;background:var(--blue);color:white;border:1px solid transparent}.btn:hover{text-decoration:none;filter:brightness(1.08)}.btn.ghost{background:#ffffff14;border-color:#ffffff55}.note{font-size:13px;color:#b5c9e4;margin-top:24px}.section{padding:77px 0}.section.alt{background:white}.kicker{font-weight:800;font-size:12px;letter-spacing:1.7px;text-transform:uppercase;color:var(--blue)}h2{font-size:clamp(29px,3.7vw,41px);line-height:1.18;letter-spacing:-1.4px;margin:8px 0 20px;color:var(--navy)}h3{font-size:21px;letter-spacing:-.45px;color:var(--navy);margin:0 0 12px}h4{margin:0 0 8px;font-size:16px;color:var(--navy)}p{margin:0 0 17px}.lead{font-size:18px;color:#516078;max-width:850px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:30px}.card{background:white;border:1px solid var(--line);padding:25px;border-radius:15px;box-shadow:0 8px 30px #142c4f06}.alt .card{background:#f8faff}.card .idx{font-size:12px;font-weight:800;letter-spacing:.8px;color:var(--blue);margin-bottom:11px}.card p{font-size:14px;color:var(--muted);margin-bottom:0}.pill{display:inline-block;padding:5px 11px;border:1px solid #c9d9fa;background:#edf4ff;border-radius:99px;color:#2357a5;font-size:12px;font-weight:700}.pipeline{margin:32px 0 20px;display:grid;grid-template-columns:1fr 44px 1fr;gap:14px;align-items:center}.stage{border:1px solid var(--line);border-radius:16px;background:white;padding:25px;min-height:176px}.stage .step{color:var(--teal);font-size:12px;font-weight:800;letter-spacing:1px}.stage p{font-size:14px;color:var(--muted)}.arrow{font-size:31px;text-align:center;color:var(--blue)}.animation{background:#0d1c34;border-radius:18px;padding:25px;margin:30px 0;box-shadow:0 22px 45px #11295018;color:white;overflow:hidden}.animhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.animhead h3{color:white;margin:0}.animlabel{color:#adc5e3;font-size:13px}.svgflow{display:block;width:100%;height:auto;margin:12px auto 0}.pulse{animation:pulse 3s ease-in-out infinite;transform-origin:center}.moving{stroke-dasharray:8 9;animation:dash 1.5s linear infinite}@keyframes dash{to{stroke-dashoffset:-34}}@keyframes pulse{50%{opacity:.55}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}.metric{border-left:4px solid var(--teal);background:#f3faf9;padding:20px}.metric strong{display:block;font-size:28px;color:#126d67;line-height:1.25}.metric span{display:block;font-size:13px;color:#47716c;margin-top:6px}.detail{display:grid;grid-template-columns:240px 1fr;gap:38px}.sidebar{position:sticky;top:85px;align-self:start;background:white;border:1px solid var(--line);padding:18px;border-radius:13px}.sidebar a{display:block;padding:8px 10px;border-radius:8px;font-size:13px;color:#49617e}.sidebar a:hover{background:var(--sky);text-decoration:none}.prose h3{margin-top:39px;scroll-margin-top:95px}.prose h3:first-child{margin-top:0}.prose p,.prose li{color:#495871}.prose ul{padding-left:23px}.figure{border:1px solid var(--line);border-radius:15px;background:white;padding:24px;margin:22px 0}.figure figcaption{color:#71809a;text-align:center;font-size:12px;margin-top:15px}.code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:13px;line-height:1.6;background:#111d30;color:#d4e4ff;padding:20px 22px;border-radius:12px;overflow:auto;white-space:pre}.tag{background:#ebf3ff;color:#2d61b2;font-size:11px;padding:3px 7px;border-radius:5px}.table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:13px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:#eaf0f8;color:#273b59}td{color:#52617b}.foot{background:#101d36;color:#b3c3dd;padding:35px 0;font-size:13px}.foot a{color:#b5d4ff}.copy{background:transparent;border:1px solid #bdcde7;border-radius:8px;padding:7px 12px;color:#28549d;cursor:pointer;font-size:12px}.repo{background:#f6f9ff;border:1px solid var(--line);padding:20px 22px;border-radius:12px}.callout{border-left:3px solid #4a84e6;background:#f0f5ff;padding:15px 18px;border-radius:0 9px 9px 0;font-size:14px;color:#41597e;margin:19px 0}.small{font-size:13px;color:#708098}.flowgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.flowbox{background:#eef4ff;border:1px solid #c9daf9;color:#264777;text-align:center;padding:14px 6px;border-radius:10px;font-size:13px;font-weight:700}.flowbox.teal{background:#e6f8f4;border-color:#b7e8db;color:#147c70}@media(max-width:800px){nav{gap:12px;font-size:12px}.cards,.metrics{grid-template-columns:1fr}.pipeline{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}.detail{grid-template-columns:1fr}.sidebar{position:static}.hero{padding:60px 0}.section{padding:54px 0}.flowgrid{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.nav{flex-wrap:wrap;gap:8px}nav{width:100%;justify-content:space-between}.animation{padding:12px}.hero h1{letter-spacing:-1.8px}.wrap{padding:0 18px}}
 </style><style>
@@ -35,9 +53,54 @@
 .interactive-animation-heading p{margin:0;color:var(--muted);font-size:14px;max-width:700px;}
 .leanhardware-animation-frame{display:block;width:100%;height:clamp(560px,76vw,850px);border:1px solid var(--line);border-radius:13px;background:var(--paper);}
 @media(max-width:700px){.interactive-animation{padding:10px;margin:30px 0 38px}.interactive-animation-heading{padding:4px 5px}.interactive-animation-heading p{font-size:13px}.leanhardware-animation-frame{height:620px;}}
-</style></head><body>
-<header><div class="nav"><a class="logo" href="#top">Lean<span>Hardware</span></a><nav><a href="#overview">Overview</a><a href="#method">Method</a><a href="#case-study">RISC-V Case Study</a><a href="https://github.com/hkust-zhiyao/LeanHardware" rel="noopener noreferrer" target="_blank">Codebase</a></nav></div></header>
-<main id="top"><section class="hero"><div class="wrap"><div class="eyebrow">Formal Methods × Agentic Hardware Development</div><h1>LeanHardware</h1><p>From ambiguous natural-language requirements to executable specifications, generated RTL, and machine-checked refinement proofs.</p><div class="actions"><a class="btn" href="#method">Explore the workflow</a><a class="btn ghost" href="#case-study">Read the RISC-V case study</a><a class="btn ghost" href="https://github.com/hkust-zhiyao/LeanHardware" rel="noopener noreferrer" target="_blank">Codebase</a></div><div class="note">Research project</div></div></section>
+</style>
+<style>
+html{scroll-padding-top:90px}
+.hero{text-align:center;padding:48px 0 44px}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{margin:0 auto 25px;max-width:980px;font-size:clamp(44px,5vw,65px)}
+.hero h1 span{display:block;margin:14px auto 0;max-width:860px;font-size:clamp(23px,2.6vw,34px);letter-spacing:-.6px;line-height:1.24;font-weight:550;text-wrap:balance}
+.hero .actions{justify-content:center;margin-top:24px}
+.team{background:white;border-bottom:1px solid var(--line)}
+.team .wrap{display:flex;align-items:center;justify-content:center;gap:clamp(24px,6vw,88px);padding-block:30px}
+.team a{display:flex;justify-content:center;align-items:center}
+.team img{max-width:100%;height:auto}
+#overview{padding-top:54px}
+.cite-actions{display:flex;gap:10px;flex-wrap:wrap}
+.cite-actions button{cursor:pointer}
+.cite-actions a{background:white;color:#245bc8;border-color:#bdcfee}
+#bibtex{padding:22px;background:var(--paper);border:1px solid var(--line);border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,monospace}
+@media(max-width:760px){
+.nav{flex-wrap:wrap;gap:5px;padding:9px 16px;justify-content:center}
+nav{width:100%;justify-content:center;gap:12px;flex-wrap:wrap}
+.hero{padding:34px 0 30px}
+.hero .actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;max-width:360px;margin-inline:auto}
+.detail>*{min-width:0}
+.nav .long-label{display:none}
+.team a:last-child img{max-width:129px}
+html{scroll-padding-top:112px}.hero .btn{padding:9px 13px}
+.team .wrap{flex-wrap:wrap;gap:22px 6%;padding:22px 14px}
+.team a{width:45%}
+.team img{max-height:35px;object-fit:contain}
+#bibtex{font-size:12px;padding:14px}
+}
+</style>
+</head><body>
+<header><div class="nav"><a class="logo" href="#top">Lean<span>Hardware</span></a><nav><a href="#overview">Overview</a><a href="#method">Method</a><a href="#case-study"><span class="long-label">RISC-V </span>Case Study</a><a href="https://github.com/hkust-zhiyao/LeanHardware" rel="noopener noreferrer" target="_blank">Codebase</a><a href="#citation">Citation</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<h1>LeanHardware<span>Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4</span></h1>
+<div class="actions">
+<a class="btn" href="https://arxiv.org/abs/2612.05355">arXiv:2612.05355</a>
+<a class="btn ghost" href="https://arxiv.org/pdf/2612.05355">Paper PDF</a>
+<a class="btn ghost" href="https://github.com/hkust-zhiyao/LeanHardware">GitHub</a>
+<a class="btn ghost" href="#citation">BibTeX</a>
+</div></div></section>
+<div class="team"><div class="wrap">
+<a href="https://hkust.edu.hk/"><img src="assets/team/hkust.svg" alt="HKUST" width="179"></a>
+<a href="https://www.hkust-gz.edu.cn/"><img src="assets/team/hkust-gz.png" alt="HKUST(GZ)" width="267"></a>
+<a href="https://www.microsoft.com/en-us/research/"><img src="assets/team/microsoft.png" alt="Microsoft Research" width="165"></a>
+</div></div>
 <section class="section" id="overview"><div class="wrap"><div class="kicker">01 / Overview</div><h2>Making AI-generated hardware trustworthy</h2><p class="lead">Language models can generate RTL from natural-language specifications. Reliable hardware development also requires an explicit interpretation of the intended behavior and evidence that the implementation satisfies it.</p><div class="cards"><article class="card"><div class="idx">CHALLENGE 01</div><h3>Ambiguous requirements</h3><p>Natural-language descriptions may permit several distinct behaviors. A plausible RTL implementation can still disagree with what the designer intended.</p></article><article class="card"><div class="idx">CHALLENGE 02</div><h3>Functional correctness</h3><p>Passing a finite set of simulations does not establish correctness for all relevant states or execution lengths.</p></article><article class="card"><div class="idx">OUR APPROACH</div><h3>Executable intent + proof</h3><p>LeanHardware clarifies requirements using discriminating traces, then uses Lean to prove that generated RTL refines the decided executable model.</p></article></div>
 <div class="kicker">Motivation</div><h2>Two questions across hardware development</h2><p><strong>What behavior should the design implement?</strong> LeanHardware formalizes candidate interpretations and asks the designer targeted questions when the interpretations disagree.</p><p><strong>Does the generated implementation satisfy that behavior?</strong> LeanHardware translates RTL into a Lean model and establishes a refinement relation through formal proof.</p>
 <div class="interactive-animation" id="interactive-workflow"><div class="interactive-animation-heading"><h3>Interactive workflow</h3><p>Follow the full process from ambiguous intent to clarified specifications, direct RTL generation, and machine-checked refinement.</p></div><iframe allowfullscreen="" class="leanhardware-animation-frame" loading="lazy" sandbox="allow-scripts" srcdoc="&lt;!DOCTYPE html&gt;
@@ -446,6 +509,46 @@ python3 case_cpu/memory/scripts/replay.py</div>
 lake build
 python3 method/check_package.py
 python3 case_cpu/memory/scripts/replay.py</div><p class="small">For the first CPU replay, do not use <code>--reuse-shallow</code>. Consult the README for agent backend configuration and full reproduction details.</p>
-</div></section></main>
-<footer class="foot"><div class="wrap"><strong style="color:white;font-size:20px">LeanHardware</strong><p style="margin:9px 0 0">Proof-driven hardware development · Research artifact</p><p style="margin:5px 0 0">This page is a self-contained static HTML site. © Research authors.</p></div></footer>
+</div></section><section class="section alt" id="citation"><div class="wrap">
+<div class="kicker">04 / Citation</div><h2>Cite LeanHardware</h2>
+<p>If you use LeanHardware in your research, please cite our <a href="https://arxiv.org/abs/2612.05355">paper</a>.</p>
+<pre id="bibtex"><code>@misc{fang2026leanhardware,
+  title = {{LeanHardware}: Bringing Formal Assurance to Vibe Hardware
+           Development from Intent to {RTL} via {Lean 4}},
+  author = {Wenji Fang and Ziyi Yang and Peichen Xie and
+            Xian Zhang and Ruize Tang and Tianyu Chen and
+            Fan Yang and Jing Wang and Yao Lu and
+            Mengming Li and Wenkai Li and Zhiyuan Yan and
+            Hongce Zhang and Zhiyao Xie},
+  year = {2026},
+  eprint = {2612.05355},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AR},
+  url = {https://arxiv.org/abs/2612.05355}
+}</code></pre>
+<div class="cite-actions"><button class="btn" id="copy-bib" type="button" hidden>Copy BibTeX</button>
+<a class="btn" download href="LeanHardware.bib">Download .bib</a></div>
+<span id="copy-status" role="status"></span>
+</div></section>
+<script>
+const copyButton = document.getElementById('copy-bib');
+copyButton.hidden = false;
+copyButton.addEventListener('click', async () => {
+  const block = document.getElementById('bibtex');
+  const status = document.getElementById('copy-status');
+  try {
+    await navigator.clipboard.writeText(block.textContent);
+    status.textContent = 'BibTeX copied.';
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(block);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    status.textContent = 'BibTeX selected. Use your device’s Copy command.';
+  }
+});
+</script>
+</main>
+<footer class="foot"><div class="wrap"><strong style="color:white;font-size:20px">LeanHardware</strong><p style="margin:9px 0 0">Proof-driven hardware development · Research artifact</p><p style="margin:5px 0 0">© Research authors.</p></div></footer>
 </body></html>
