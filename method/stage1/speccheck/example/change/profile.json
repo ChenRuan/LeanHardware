@@ -1,0 +1,16 @@
+{
+  "axes": {
+    "enabled": [
+      0,
+      1
+    ],
+    "request": [
+      0,
+      1
+    ]
+  },
+  "bits": {
+    "grant": 1
+  },
+  "frame": "Combinational grant; both inputs are single bits."
+}

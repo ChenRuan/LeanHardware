@@ -1,0 +1,2 @@
+When enabled is 0, grant must be 0.
+When enabled is 1 and request is 1, grant must be 1.

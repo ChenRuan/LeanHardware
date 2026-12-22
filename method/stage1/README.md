@@ -25,4 +25,9 @@ python3 -m leanspec.author --help
 
 See [leanspec/README.md](leanspec/README.md) for the workflow and the [source-based detection summary](docs/stage1-spec-issue-detection-summary.md) for the detection mechanisms.
 
+Optional: [SpecCheck](speccheck/README.md) checks two source-linked readings
+of a finite input slice and can flag observation-phase mismatches using the
+round-one step 02 snapshot, before diagnosis. It neither changes the default
+pipeline nor supplies designer answers.
+
 `LeanSpec/Handoff.lean` provides selection from a finite observation relation and its soundness/exactness theorems. Stage 2's MUX e2e profile additionally checks exact correspondence with the original `admits` relation for arbitrary-length traces. A finite diagnosis sweep is not a substitute for that proof.

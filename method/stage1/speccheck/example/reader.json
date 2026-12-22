@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "when": {
+        "enabled": 0
+      },
+      "set": {
+        "grant": 0
+      },
+      "lines": [
+        1
+      ]
+    },
+    {
+      "when": {
+        "enabled": 1,
+        "request": 1
+      },
+      "set": {
+        "grant": 1
+      },
+      "lines": [
+        2
+      ]
+    }
+  ],
+  "notes": []
+}
