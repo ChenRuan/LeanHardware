@@ -8,6 +8,8 @@ back to the specification reviewer. Do not treat an unanswered question as a rul
 
 This opt-in adapter is outside the default pipeline. It does not launch an agent,
 run untrusted designs, load a benchmark, or silently edit an approved spec.
+If an observation could contradict an approved requirement, use the
+[protected review](PROTECTED.md) before handing the observation to the editor.
 
 ## Replay the finite check
 

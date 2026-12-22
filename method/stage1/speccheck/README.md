@@ -4,6 +4,8 @@ Already have a draft, or need to revisit an earlier timing decision?
 See [temporal feedback](TEMPORAL.md) for an optional, independent observation
 channel with an end-to-end example, prompt separation and finite Lean checks.
 It does not change the default LeanHardware pipeline.
+For hard requirements, [check the designer's answer](PROTECTED.md) before
+letting a new observation override a previous decision.
 
 Check a **translation** before relying on a proof about the translation.
 The two commands below are optional. They do not modify the LeanSpec pipeline,
