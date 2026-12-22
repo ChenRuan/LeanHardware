@@ -1,5 +1,10 @@
 # SpecCheck: a read-only review alongside LeanSpec
 
+Already have a draft, or need to revisit an earlier timing decision?
+See [temporal feedback](TEMPORAL.md) for an optional, independent observation
+channel with an end-to-end example, prompt separation and finite Lean checks.
+It does not change the default LeanHardware pipeline.
+
 Check a **translation** before relying on a proof about the translation.
 The two commands below are optional. They do not modify the LeanSpec pipeline,
 feed the designer, load generated Lean from a case, call a model, or read RTL.

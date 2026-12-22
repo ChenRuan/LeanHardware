@@ -1,0 +1,15 @@
+{
+  "widths": { "done": 1 },
+  "histories": [
+    {
+      "id": "two-requests-with-idle-tail",
+      "endpoint": "rise",
+      "samples": [
+        {"cycle": 1, "phase": "rise", "designer": {"done": 0}, "draft": {"done": 0}, "revision": {"done": 0}},
+        {"cycle": 2, "phase": "rise", "designer": {"done": 1}, "draft": {"done": 0}, "revision": {"done": 1}},
+        {"cycle": 3, "phase": "rise", "designer": {"done": 0}, "draft": {"done": 1}, "revision": {"done": 0}},
+        {"cycle": 4, "phase": "rise", "designer": {"done": 0}, "draft": {"done": 0}, "revision": {"done": 0}}
+      ]
+    }
+  ]
+}
